@@ -1,0 +1,941 @@
+[ WARN:0@0.603] global cap.cpp:456 open VIDEOIO(AVFOUNDATION): raised unknown C++ exception!
+
+
+[ WARN:0@0.603] global cap.cpp:477 open VIDEOIO(AVFOUNDATION): backend is generally available but can't be used to capture by index
+OpenCV: out device of bound (0-2): 3
+OpenCV: camera failed to properly initialize!
+[ WARN:0@1.118] global cap.cpp:477 open VIDEOIO(AVFOUNDATION): backend is generally available but can't be used to capture by index
+OpenCV: out device of bound (0-2): 4
+OpenCV: camera failed to properly initialize!
+[ WARN:0@1.122] global cap.cpp:477 open VIDEOIO(AVFOUNDATION): backend is generally available but can't be used to capture by index
+OpenCV: out device of bound (0-2): 5
+OpenCV: camera failed to properly initialize!
+[ WARN:0@1.128] global cap.cpp:477 open VIDEOIO(AVFOUNDATION): backend is generally available but can't be used to capture by index
+探测到的相机:
+  index=0  1920x1080  brightness=143
+  index=2  1920x1080  brightness=6
+
+→ top=0  wrist=2
+
+启动录制 …
+
+objc[36435]: Class AVFFrameReceiver is implemented in both /opt/homebrew/anaconda3/envs/lerobot/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x104370328) and /opt/homebrew/anaconda3/envs/lerobot/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x12df443a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[36435]: Class AVFAudioReceiver is implemented in both /opt/homebrew/anaconda3/envs/lerobot/lib/python3.12/site-packages/cv2/.dylibs/libavdevice.63.1.102.dylib (0x104370378) and /opt/homebrew/anaconda3/envs/lerobot/lib/python3.12/site-packages/av/.dylibs/libavdevice.63.1.102.dylib (0x12df443f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+INFO 2026-12-03 17:39:27 t/record.py:292 {'dataset': {'episode_time_s': 20,
+             'fps': 30,
+             'num_episodes': 5,
+             'num_image_writer_processes': 0,
+             'num_image_writer_threads_per_camera': 4,
+             'private': False,
+             'push_to_hub': False,
+             'repo_id': 'cherry/so101_pick_place',
+             'reset_time_s': 5,
+             'root': None,
+             'single_task': 'pick up the block and place it into the box',
+             'tags': None,
+             'video': True,
+             'video_encoding_batch_size': 1},
+ 'display_data': False,
+ 'play_sounds': True,
+ 'policy': None,
+ 'resume': False,
+ 'robot': {'calibration_dir': None,
+           'cameras': {'top': {'color_mode': <ColorMode.RGB: 'rgb'>,
+                               'fps': 30,
+                               'height': 480,
+                               'index_or_path': 0,
+                               'rotation': <Cv2Rotation.NO_ROTATION: 0>,
+                               'warmup_s': 3,
+                               'width': 640},
+                       'wrist': {'color_mode': <ColorMode.RGB: 'rgb'>,
+                                 'fps': 30,
+                                 'height': 480,
+                                 'index_or_path': 2,
+                                 'rotation': <Cv2Rotation.NO_ROTATION: 0>,
+                                 'warmup_s': 3,
+                                 'width': 640}},
+           'disable_torque_on_disconnect': True,
+           'id': 'my_follower',
+           'max_relative_target': 15,
+           'port': '/dev/cu.usbmodem5CE51227511',
+           'use_degrees': False},
+ 'teleop': {'calibration_dir': None,
+            'id': 'my_leader',
+            'port': '/dev/cu.usbmodem5CE51149701',
+            'use_degrees': False}}
+INFO 2026-12-03 17:39:31 a_opencv.py:179 OpenCVCamera(2) connected.
+INFO 2026-12-03 17:39:35 a_opencv.py:179 OpenCVCamera(0) connected.
+INFO 2026-12-03 17:39:35 follower.py:104 my_follower SO101Follower connected.
+INFO 2026-12-03 17:39:35 01_leader.py:82 my_leader SO101Leader connected.
+INFO 2026-12-03 17:39:35 ls/utils.py:227 Recording episode 0
+WARNING 2026-12-03 17:39:35 l/darwin.py:218 This process is not trusted! Input event monitoring will not be possible until it is added to accessibility clients.
+WARNING 2026-12-03 17:39:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 16.76706827309237},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 8.494351382937282},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': 2.6056338028168966}}
+WARNING 2026-12-03 17:39:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 17.08835341365462},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 8.650175301908845},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': 2.16549295774648}}
+WARNING 2026-12-03 17:39:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 18.93574297188755},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 10.208414491624467},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': 0.40492957746479874}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 24.718875502008032},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 16.129723412543825},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -5.492957746478879}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 27.610441767068274},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 19.090377873003504},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -8.045774647887328}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 33.87550200803213},
+    'shoulder_pan': {   'original goal_pos': 25.69659442724459,
+                        'safe goal_pos': 24.933774834437088},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -13.76760563380283}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 39.41767068273093},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -19.225352112676063}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 42.14859437751004},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -22.042253521126767}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 48.57429718875502},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -27.94014084507043}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 51.22489959839357},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -30.66901408450704}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 57.088353413654616},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -36.21478873239437}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 59.81927710843374},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -39.03169014084507}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 66.00401606425703},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -45.1056338028169}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 68.81526104417671},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -47.658450704225345}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 74.75903614457832},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -53.46830985915493}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 77.48995983935743},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -56.28521126760564}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 83.59437751004016},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -62.44718309859155}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 86.4859437751004},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -65.08802816901408}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 92.429718875502},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -71.25}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 98.39357429718876,
+                   'safe goal_pos': 95.24096385542168},
+    'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -74.15492957746478}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -80.40492957746478}}
+WARNING 2026-12-03 17:39:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -83.30985915492957}}
+WARNING 2026-12-03 17:39:37 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -89.64788732394366}}
+WARNING 2026-12-03 17:39:37 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -92.55281690140845}}
+WARNING 2026-12-03 17:39:37 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'wrist_flex': {   'original goal_pos': -99.74248927038627,
+                      'safe goal_pos': -99.15492957746478}}
+INFO 2026-12-03 17:39:55 ls/utils.py:227 Reset the environment
+Map:   0%|          | 0/399 [00:00<?, ? examples/s]Map: 100%|██████████| 399/399 [00:00<00:00, 8190.84 examples/s]
+Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 2319.86ba/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+INFO 2026-12-03 17:40:05 ls/utils.py:227 Recording episode 1
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 82.34939759036145}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 82.34939759036145}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 82.18875502008032}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 80.1004016064257}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 77.28915662650601}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 70.54216867469879}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 67.9718875502008}}
+WARNING 2026-12-03 17:40:05 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 62.34939759036145}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 59.377510040160644}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 53.032128514056225}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 50.3012048192771}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 44.3574297188755}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 41.46586345381526}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 35.441767068273094}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 32.46987951807229}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 26.365461847389554}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 20.58232931726907}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 16.00401606425703}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 11.666666666666668}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 8.373493975903614}}
+WARNING 2026-12-03 17:40:06 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 1.3654618473895583,
+                   'safe goal_pos': 1.7068273092369495}}
+WARNING 2026-12-03 17:40:14 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'elbow_flex': {   'original goal_pos': 41.80662732637313,
+                      'safe goal_pos': 42.851615839781516}}
+WARNING 2026-12-03 17:40:14 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'elbow_flex': {   'original goal_pos': 39.08306854289606,
+                      'safe goal_pos': 40.75785161583977}}
+WARNING 2026-12-03 17:40:14 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'elbow_flex': {   'original goal_pos': 34.089877439854746,
+                      'safe goal_pos': 35.751024123805195}}
+WARNING 2026-12-03 17:40:14 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'elbow_flex': {   'original goal_pos': 31.820245120290508,
+                      'safe goal_pos': 33.74829312699137}}
+WARNING 2026-12-03 17:40:14 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'elbow_flex': {   'original goal_pos': 28.098048116205177,
+                      'safe goal_pos': 29.105598543468375}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.578313253012048,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:24 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+INFO 2026-12-03 17:40:25 ls/utils.py:227 Reset the environment
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:25 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.044176706827308}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:26 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.140562248995984,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 5.0602409638554215,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.979919678714859,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.819277108433735,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.819277108433735,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.738955823293173,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:27 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:28 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:29 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+WARNING 2026-12-03 17:40:30 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 4.658634538152611,
+                   'safe goal_pos': 6.2048192771084345}}
+Map:   0%|          | 0/401 [00:00<?, ? examples/s]Map: 100%|██████████| 401/401 [00:00<00:00, 6934.45 examples/s]
+Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 2221.56ba/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+INFO 2026-12-03 17:40:35 ls/utils.py:227 Recording episode 2
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.4136546184739,
+                   'safe goal_pos': 36.204819277108435}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.49397590361446,
+                   'safe goal_pos': 36.204819277108435}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.49397590361446,
+                   'safe goal_pos': 36.204819277108435}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.49397590361446,
+                   'safe goal_pos': 36.68674698795181}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.57429718875501,
+                   'safe goal_pos': 37.971887550200805}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 93.81526104417671,
+                   'safe goal_pos': 44.07630522088354}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.37751004016064,
+                   'safe goal_pos': 46.88755020080321}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.93975903614458,
+                   'safe goal_pos': 52.99196787148594}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.93975903614458,
+                   'safe goal_pos': 55.72289156626506}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.93975903614458,
+                   'safe goal_pos': 61.666666666666664}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.93975903614458,
+                   'safe goal_pos': 64.39759036144578}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.93975903614458,
+                   'safe goal_pos': 70.42168674698794}}
+WARNING 2026-12-03 17:40:35 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.85943775100402,
+                   'safe goal_pos': 73.39357429718876}}
+WARNING 2026-12-03 17:40:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.77911646586345,
+                   'safe goal_pos': 79.2570281124498}}
+WARNING 2026-12-03 17:40:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.61847389558233,
+                   'safe goal_pos': 82.14859437751004}}
+WARNING 2026-12-03 17:40:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.61847389558233,
+                   'safe goal_pos': 88.1726907630522}}
+WARNING 2026-12-03 17:40:36 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 94.61847389558233,
+                   'safe goal_pos': 90.90361445783132}}
+WARNING 2026-12-03 17:40:39 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 15.903614457831324,
+                   'safe goal_pos': 16.32530120481928}}
+WARNING 2026-12-03 17:40:39 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 9.879518072289157,
+                   'safe goal_pos': 10.301204819277107}}
+WARNING 2026-12-03 17:40:39 ts/utils.py:106 Relative goal position magnitude had to be clamped to be safe.
+{   'gripper': {   'original goal_pos': 7.228915662650602,
+                   'safe goal_pos': 7.329317269076306}}
+INFO 2026-12-03 17:40:55 ls/utils.py:227 Reset the environment
+Map:   0%|          | 0/401 [00:00<?, ? examples/s]Map: 100%|██████████| 401/401 [00:00<00:00, 7106.05 examples/s]
+Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 2468.69ba/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+INFO 2026-12-03 17:41:05 ls/utils.py:227 Recording episode 3
+INFO 2026-12-03 17:41:25 ls/utils.py:227 Reset the environment
+Map:   0%|          | 0/401 [00:00<?, ? examples/s]Map: 100%|██████████| 401/401 [00:00<00:00, 6738.58 examples/s]
+Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 2559.06ba/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+INFO 2026-12-03 17:41:35 ls/utils.py:227 Recording episode 4
+Map:   0%|          | 0/400 [00:00<?, ? examples/s]Map: 100%|██████████| 400/400 [00:00<00:00, 9112.85 examples/s]
+Creating parquet from Arrow format:   0%|          | 0/1 [00:00<?, ?ba/s]Creating parquet from Arrow format: 100%|██████████| 1/1 [00:00<00:00, 2538.92ba/s]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [version]:	SVT-AV1 Encoder Lib v4.2.0
+Svt[info]: SVT [build]  :	Apple LLVM 15.0.0 (clang-1500.3.9.4)	 64 bit
+Svt[info]: LIB Build date: Jan  1 1970 00:00:00
+Svt[info]: -------------------------------------------
+Svt[info]: Level of Parallelism: 4
+Svt[info]: Number of PPCS 107
+Svt[info]: [asm level on system : up to neon_i8mm]
+Svt[info]: [asm level selected : up to neon_i8mm]
+Svt[info]: -------------------------------------------
+Svt[info]: SVT [config]: main profile	tier (auto)	level (auto)
+Svt[info]: SVT [config]: width / height / fps numerator / fps denominator 		: 640 / 480 / 30 / 1
+Svt[info]: SVT [config]: bit-depth / color format 					: 8 / YUV420
+Svt[info]: SVT [config]: preset / tune / pred struct 					: 8 / PSNR / random access
+Svt[info]: SVT [config]: gop size / mini-gop size / key-frame type 			: 2 / 32 / key frame
+Svt[info]: SVT [config]: BRC mode / rate factor 					: CRF / 30.00 
+Svt[info]: SVT [config]: AQ mode / Variance Boost 					: 2 / 0
+Svt[info]: SVT [config]: sharpness / luminance-based QP bias 				: 0 / 0
+Svt[info]: SVT [config]: QP scale compress strength 					: 0
+Svt[info]: -------------------------------------------
+INFO 2026-12-03 17:41:59 ls/utils.py:227 Stop recording
+INFO 2026-12-03 17:42:02 a_opencv.py:491 OpenCVCamera(2) disconnected.
+INFO 2026-12-03 17:42:02 a_opencv.py:491 OpenCVCamera(0) disconnected.
+INFO 2026-12-03 17:42:02 follower.py:230 my_follower SO101Follower disconnected.
+INFO 2026-12-03 17:42:02 1_leader.py:156 my_leader SO101Leader disconnected.
+INFO 2026-12-03 17:42:02 ls/utils.py:227 Exiting
