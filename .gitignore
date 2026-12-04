@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# 训练产物（checkpoint、模型权重）
+outputs/
+!lerobot/outputs/
+wandb/
+
+# 运行日志
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+
+# 密钥（HuggingFace token 等）
+.env
+.env.*
+
+# 注：lerobot/ 作为整体跟踪，它自身的忽略规则在 lerobot/.gitignore 里。
